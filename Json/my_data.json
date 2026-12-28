@@ -6665,5 +6665,145 @@
     "tipo_usuario": "Recurrente",
     "tiempo_promedio_pagina": 0,
     "fuente_trafico": "Directo"
+  },
+  {
+    "ip": "2607:fb90:792a:8b28:459c:8584:79c8:ddd0",
+    "pais": "US",
+    "fecha_hora_entrada": "2026-12-15 14:10:16",
+    "origen": "https://asereshops.com/p/prod_1792383985919_d8ihmhnra",
+    "afiliado": "Ninguno",
+    "duracion_sesion_segundos": 0,
+    "tiempo_carga_pagina_ms": 0,
+    "nombre_comprador": "Ileana Vila Rodriguez",
+    "telefono_comprador": "+1305 970 7233",
+    "nombre_persona_entrega": "Ana Gerez",
+    "telefono_persona_entrega": "+53 63060062",
+    "correo_comprador": "vilarodriguez61@gmail.com",
+    "direccion_envio": "Edificio 22, Apt. E-1, Buena Vista. Las Tunas",
+    "compras": [
+      {
+        "id": "prod_1792383985919_d8ihmhnra",
+        "name": "Leche en Polvo 1Kg",
+        "quantity": 2,
+        "type": "product",
+        "unitPrice": 8.97,
+        "discount": 0
+      }
+    ],
+    "precio_compra_total": "17.94",
+    "navegador": "Chrome",
+    "sistema_operativo": "Linux",
+    "tipo_usuario": "Recurrente",
+    "tiempo_promedio_pagina": 0,
+    "fuente_trafico": "Directo"
+  },
+  {
+    "ip": "2607:fb91:19a0:43f:3953:25e2:f67f:5a66",
+    "pais": "US",
+    "fecha_hora_entrada": "2026-12-21 08:43:27",
+    "origen": "https://asereshops.com/p/mlgzank2-1pwcv2o",
+    "afiliado": "Ninguno",
+    "duracion_sesion_segundos": 0,
+    "tiempo_carga_pagina_ms": 0,
+    "nombre_comprador": "Ileana Vila Rodriguez",
+    "telefono_comprador": "+1305 970 7233",
+    "nombre_persona_entrega": "Ana Gerez",
+    "telefono_persona_entrega": "+53 63060062",
+    "correo_comprador": "vilarodriguez61@gmail.com",
+    "direccion_envio": "Edificio 22, Apt. E-1, Buena Vista. Las Tunas",
+    "compras": [
+      {
+        "id": "mlgzank2-1pwcv2o",
+        "name": "Cartón de Huevos",
+        "quantity": 1,
+        "type": "product",
+        "unitPrice": 9.99,
+        "discount": 0
+      }
+    ],
+    "precio_compra_total": "9.99",
+    "navegador": "Chrome",
+    "sistema_operativo": "Linux",
+    "tipo_usuario": "Recurrente",
+    "tiempo_promedio_pagina": 0,
+    "fuente_trafico": "Directo"
+  },
+  {
+    "ip": "2607:fb91:19a0:43f:3953:25e2:f67f:5a66",
+    "pais": "US",
+    "fecha_hora_entrada": "2026-12-21 08:50:18",
+    "origen": "https://asereshops.com/p/mlgzank1-16w7pq2",
+    "afiliado": "Ninguno",
+    "duracion_sesion_segundos": 0,
+    "tiempo_carga_pagina_ms": 0,
+    "nombre_comprador": "Ileana Vila Rodriguez",
+    "telefono_comprador": "+1305 970 7233",
+    "nombre_persona_entrega": "Ana Gerez",
+    "telefono_persona_entrega": "+53 63060062",
+    "correo_comprador": "vilarodriguez61@gmail.com",
+    "direccion_envio": "Edificio 22, Apt. E-1, Buena Vista. Las Tunas",
+    "compras": [
+      {
+        "id": "mlgzank1-16w7pq2",
+        "name": "Queso blanco x Lb",
+        "quantity": 2,
+        "type": "product",
+        "unitPrice": 2.29,
+        "discount": 0
+      }
+    ],
+    "precio_compra_total": "4.58",
+    "navegador": "Chrome",
+    "sistema_operativo": "Linux",
+    "tipo_usuario": "Recurrente",
+    "tiempo_promedio_pagina": 0,
+    "fuente_trafico": "Directo"
+  },
+  {
+    "ip": "50.244.144.93",
+    "pais": "US",
+    "fecha_hora_entrada": "2026-12-22 11:51:01",
+    "origen": "https://asereshops.com/#category=despensa",
+    "afiliado": "Ninguno",
+    "duracion_sesion_segundos": 0,
+    "tiempo_carga_pagina_ms": 0,
+    "nombre_comprador": "Juan Carlos Heredia Lopez",
+    "telefono_comprador": "13055094055",
+    "nombre_persona_entrega": "Juan Emilio Marrero Nuñez",
+    "telefono_persona_entrega": "+53 5 8749816",
+    "correo_comprador": "juanka9205@gmail.com",
+    "direccion_envio": "Menocal #39 entre Carretera Central y Lorenzo ortiz",
+    "compras": [
+      {
+        "id": "prod_1792383985919_d8ihmhnra",
+        "name": "Leche en Polvo 1Kg",
+        "quantity": 2,
+        "type": "product",
+        "unitPrice": 8.97,
+        "discount": 0
+      },
+      {
+        "id": "prod_1795269149912_0qapm5cje",
+        "name": "Paquete de Chocolate en Polvo 400g Neska",
+        "quantity": 2,
+        "type": "product",
+        "unitPrice": 3.19,
+        "discount": 0
+      },
+      {
+        "id": "prod_1795536947165_q0nf0c83i",
+        "name": "Pasta de tomate 210g",
+        "quantity": 10,
+        "type": "product",
+        "unitPrice": 1.29,
+        "discount": 0
+      }
+    ],
+    "precio_compra_total": "37.22",
+    "navegador": "Chrome",
+    "sistema_operativo": "Linux",
+    "tipo_usuario": "Recurrente",
+    "tiempo_promedio_pagina": 0,
+    "fuente_trafico": "Directo"
   }
 ]
